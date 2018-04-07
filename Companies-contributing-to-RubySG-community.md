@@ -1,6 +1,6 @@
 Meetup Sponsors & Speakers (since Jun '17)
 
-| Month | Sponsors |  Speakers |
+| Month | Sponsors (Venue, Food) |  Speakers |
 | :--:    | :--: | :---: |
 | Apr '18 | Kaligo, Wantedly | Sam Hon (Silicon Jungles), Sathiya (MoneySmart.sg) |
 | Jan '18 | SP Group, John's Pizza |  Daniel Goh (ALPHACamp), Dilum Navanjana (Celluloid Core team) |
