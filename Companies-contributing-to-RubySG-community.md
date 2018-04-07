@@ -19,7 +19,7 @@ Meetup Sponsors & Speakers (since Jun '17)
 | Silicon Jungles | 3 | 1 | 7 |
 | Wantedly | 3 |  | 6 |
 | Rakuten Viki | 2 | 1 | 5 |
-| Kaligo | 1 | 1 | 3 |
+| Kaligo | 2 | 1 | 5 |
 | SP group | 1 | 1 | 3 |
 | TradeGecko | 1 | 1 | 3 |
 | MoneySmart.sg |  | 2 | 2 |
