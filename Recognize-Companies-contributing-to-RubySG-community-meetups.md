@@ -1,0 +1,29 @@
+Meetup Sponsors & Speakers (since Jun '17)
+
+| Month | Sponsors |  Speakers |
+| :--:    | :--: | :---: |
+| Apr '18 | Kaligo, Wantedly | Sam Hon (Silicon Jungles), Sathiya (MoneySmart.sg) |
+| Jan '18 | SP Group, John's Pizza |  Daniel Goh (ALPHACamp), Dilum Navanjana (Celluloid Core team) |
+| Dec '17 | Wantedly (2x) | -- |
+| Nov '17 | Kaligo, Silicon Jungles | Justin (GuavaPass), Wei-liang (EngageRocket) |
+| Sep '17 | TradeGecko, Silicon Jungles | Bruce Li (Honestbee), Gherry (TradeGecko) |
+| Aug '17 | Rakuten Viki (2x) | Mykola (Pocketmath), Weiyuan (Rakuten Viki), Mohnish (MoneySmart.sg) |
+| Jul '17 | Facebook, Silicon Jungles | Ted (RuboCop/EngageRocket), Grzegorz (Kaligo), Yangyu (SP Group) |
+
+---
+
+**Community Contributions** (since Jun '17)
+
+| Company Name | Meetups Sponsored (2x) | Speakers Sent (1x) | Contribution Index |
+| :--: | :--: | :--: | :--: |
+| Silicon Jungles | 3 | 1 | 7 |
+| Wantedly | 3 |  | 6 |
+| Rakuten Viki | 2 | 1 | 5 |
+| Kaligo | 1 | 1 | 3 |
+| SP group | 1 | 1 | 3 |
+| TradeGecko | 1 | 1 | 3 |
+| MoneySmart.sg |  | 2 | 2 |
+| EngageRocket |  | 2 | 2 |
+| Pocketmath |  | 1 | 1 |
+| GuavaPass |  | 1 | 1 |
+| Honestbee |  | 1 | 1 |
