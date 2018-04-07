@@ -14,7 +14,7 @@ Meetup Sponsors & Speakers (since Jun '17)
 
 **Community Contributions** (since Jun '17)
 
-| Company Name | Meetups Sponsored (2x) | Speakers Sent (1x) | Contribution Index |
+| Company Name | Meetups Sponsored | Speakers Sent | Contribution Index* |
 | :--: | :--: | :--: | :--: |
 | Silicon Jungles | 3 | 1 | 7 |
 | Wantedly | 3 |  | 6 |
@@ -27,3 +27,5 @@ Meetup Sponsors & Speakers (since Jun '17)
 | Pocketmath |  | 1 | 1 |
 | GuavaPass |  | 1 | 1 |
 | Honestbee |  | 1 | 1 |
+
+Contribution Index = Meetups Sponsored * 2 + Speakers Sent
