@@ -2,6 +2,7 @@ Meetup Sponsors & Speakers (since Jun '17)
 
 | Month | Sponsors (Venue, Food) |  Speakers |
 | :--:    | :--: | :---: |
+| Jun '18 | Stripe (2x) | Jun Qi (Thoughtworks), Kenneth Teh (Grain) |
 | May '18 | TechInAsia, Silicon Jungles | Ted (EngageRocket), Peter Zaitsev (Percona), Wei-liang (EngageRocket) |
 | Apr '18 | Kaligo, Wantedly | Sam Hon (Silicon Jungles), Sathiya (MoneySmart.sg) |
 | Jan '18 | SP Group, John's Pizza |  Daniel Goh (ALPHACamp), Dilum Navanjana (Celluloid Core team) |
@@ -26,7 +27,10 @@ Meetup Sponsors & Speakers (since Jun '17)
 | TradeGecko | 1 | 1 | 3 |
 | MoneySmart.sg |  | 2 | 2 |
 | Pocketmath |  | 1 | 1 |
+| Thoughtworks |  | 1 | 1 |
+| Grain     |  | 1 | 1 |
 | GuavaPass |  | 1 | 1 |
 | Honestbee |  | 1 | 1 |
+
 
 Contribution Index = Meetups Sponsored * 2 + Speakers Sent
