@@ -2,6 +2,7 @@ Meetup Sponsors & Speakers (since Jun '17)
 
 | Month | Sponsors (Venue, Food) |  Speakers |
 | :--:    | :--: | :---: |
+| May '18 | TechInAsia, Silicon Jungles | Ted (EngageRocket), Peter Zaitsev (Percona), Wei-liang (EngageRocket) |
 | Apr '18 | Kaligo, Wantedly | Sam Hon (Silicon Jungles), Sathiya (MoneySmart.sg) |
 | Jan '18 | SP Group, John's Pizza |  Daniel Goh (ALPHACamp), Dilum Navanjana (Celluloid Core team) |
 | Dec '17 | Wantedly (2x) | -- |
@@ -16,14 +17,14 @@ Meetup Sponsors & Speakers (since Jun '17)
 
 | Company Name | Meetups Sponsored | Speakers Sent | Contribution Index* |
 | :--: | :--: | :--: | :--: |
-| Silicon Jungles | 3 | 1 | 7 |
+| Silicon Jungles | 4 | 1 | 9 |
 | Wantedly | 3 |  | 6 |
 | Rakuten Viki | 2 | 1 | 5 |
 | Kaligo | 2 | 1 | 5 |
+| EngageRocket |  | 4 | 4 |
 | SP group | 1 | 1 | 3 |
 | TradeGecko | 1 | 1 | 3 |
 | MoneySmart.sg |  | 2 | 2 |
-| EngageRocket |  | 2 | 2 |
 | Pocketmath |  | 1 | 1 |
 | GuavaPass |  | 1 | 1 |
 | Honestbee |  | 1 | 1 |
