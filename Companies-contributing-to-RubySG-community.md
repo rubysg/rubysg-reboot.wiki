@@ -2,6 +2,7 @@ Meetup Sponsors & Speakers (since Jun '17)
 
 | Month | Sponsors (Venue, Food) |  Speakers |
 | :--:    | :--: | :---: |
+| Jul '18 | Viki (2x) | Matz (Rakuten), Duong Nyugen Donovan (Viki) |
 | Jun '18 | Stripe (2x) | Jun Qi (Thoughtworks), Kenneth Teh (Grain) |
 | May '18 | TechInAsia, Silicon Jungles | Ted (EngageRocket), Peter Zaitsev (Percona), Wei-liang (EngageRocket) |
 | Apr '18 | Kaligo, Wantedly | Sam Hon (Silicon Jungles), Sathiya (MoneySmart.sg) |
@@ -18,9 +19,9 @@ Meetup Sponsors & Speakers (since Jun '17)
 
 | Company Name | Meetups Sponsored | Speakers Sent | Contribution Index* |
 | :--: | :--: | :--: | :--: |
+| Rakuten Viki | 4 | 2 | 10 |
 | Silicon Jungles | 4 | 1 | 9 |
 | Wantedly | 3 |  | 6 |
-| Rakuten Viki | 2 | 1 | 5 |
 | Kaligo | 2 | 1 | 5 |
 | Stripe | 2 | | 4 |
 | EngageRocket |  | 4 | 4 |
