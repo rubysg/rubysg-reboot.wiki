@@ -2,6 +2,7 @@ Meetup Sponsors & Speakers (since Jun '17)
 
 | Month | Sponsors (Venue, Food) |  Speakers |
 | :--:    | :--: | :---: |
+| Aug '18 | Shopify (2x) | Grzegorz (Kaligo), Ted (EngageRocket) |
 | Jul '18 | Viki (2x) | Matz (Rakuten), Duong Nyugen Donovan (Viki) |
 | Jun '18 | Stripe (2x) | Jun Qi (Thoughtworks), Kenneth Teh (Grain) |
 | May '18 | TechInAsia, Silicon Jungles | Ted (EngageRocket), Peter Zaitsev (Percona), Wei-liang (EngageRocket) |
