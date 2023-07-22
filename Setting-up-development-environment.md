@@ -6,7 +6,7 @@ This application is made up of 4 parts. In most cases you probably don't need to
 
 ### 1/ Rails app
 
-This is the core of the entire web application. This app serves the website and also the API.
+This is the core of the entire web application. This app serves the website and also the API. A Postgres database is also required to start the Rails app so get it running before you get started. If you are using Mac, you can use [PostgresApp](https://postgresapp.com/) to get started easily. 
 
 How to start:
 1. Open a new terminal
